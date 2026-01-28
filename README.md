@@ -1,6 +1,6 @@
 # Fuel Optimization API
 
-[▶️ Watch the Demo Video](YOUR_LOOM_LINK_HERE)
+[▶️ Watch the Demo Video](https://www.loom.com/share/e95c7877d241454eb4db0b87d543d0dc)
 
 A Django REST API that calculates fuel-optimized driving routes across the USA. It uses a **Greedy Algorithm** to minimize fuel costs while ensuring the vehicle never exceeds its 500-mile range limit.
 
